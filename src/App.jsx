@@ -77,7 +77,7 @@ const projectTemplates = [
     description: 'Access the vast collection of video,movies and series',
     tech: 'React,mongodb,express,node.js',
     image: webStreamImg,
-    liveLink: 'luxe-two-ruddy.vercel.app',
+    liveLink: 'https://luxe-two-ruddy.vercel.app/',
     githubLink: 'https://github.com/ManasCoding/WebStream',
   },
   {
@@ -86,7 +86,7 @@ const projectTemplates = [
     description: 'A comprehensive hospital management system for seamless healthcare operations.',
     tech: 'React,CSS,Javascript',
     image: mercyHospitalImg,
-    liveLink: 'mercy-hms-project.vercel.app/',
+    liveLink: 'https://mercy-hms-project.vercel.app/',
     githubLink: 'https://github.com/ManasCoding/Mercy_HMS_Project.git',
   },
   {
@@ -95,7 +95,7 @@ const projectTemplates = [
     description: 'A comprehensive platform for electronics and gadgets.',
     tech: 'Tailwind css,Javascript,Node js,react',
     image: techStoreImg,
-    liveLink: 'techstore-frontend.vercel.app',
+    liveLink: 'https://techstore-frontend.vercel.app/',
     githubLink: 'https://github.com/ManasCoding/TechStore-Frontend.git'
   },
 ]
@@ -211,7 +211,7 @@ function App() {
               </div>
               <h1 className="hero-title">MANAS KUMAR GUMANSINGH</h1>
               <p className="hero-role">
-                Full-Stack Developer <span className="highlight-pipe">|</span> React.js & AI Automation
+                Full-Stack MERN Developer <span className="highlight-pipe">|</span> React.js & Node.js Developer
               </p>
               <p className="typing-line" aria-live="polite">
                 <span>{typingText}</span>
